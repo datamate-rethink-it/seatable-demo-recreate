@@ -190,7 +190,7 @@ ENABLE_UPDATE_USER_INFO = False    # nicht dokumentiert
 ENABLE_CHANGE_PASSWORD = False   # ldap darf sowieso nie ändern, normale dürfen immer. scheint nicht konfigurierbar zu sein.
 
 ENABLE_UNIVERSAL_APP_HTML_PAGES = True
-DTABLE_HTML_PAGES_SERVER_URL = 'https://${SEATABLE_URL}/app-server/'
+DTABLE_HTML_PAGES_SERVER_URL = '${SEATABLE_URL}/app-server/'
 " | tee -a /opt/seatable-server/seatable/conf/dtable_web_settings.py >/dev/null
 
 ## update seafile.conf
